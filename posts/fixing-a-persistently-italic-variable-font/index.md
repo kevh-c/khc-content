@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Fixing a persistently italic variable font
 summary: Using a variable font on your site and its rendering in italics? This might help.
 date: 2023-01-05

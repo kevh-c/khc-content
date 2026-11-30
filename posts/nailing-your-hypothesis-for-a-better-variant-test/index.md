@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Nailing your hypothesis for a better variant test
 summary: Why your testing plan is your be-all or end-all for useful user research and how a strong hypothesis can help.
 date: 2017-05-11

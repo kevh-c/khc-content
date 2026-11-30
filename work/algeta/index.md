@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Algeta
 summary: Rebrand and site redesign for a state-of-the-art pharmaceutical company.
 tags:

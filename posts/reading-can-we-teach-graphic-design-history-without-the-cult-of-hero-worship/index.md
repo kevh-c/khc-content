@@ -1,4 +1,5 @@
 ---
+draft: false
 title: >
     Reading: “Can We Teach Graphic Design History Without the Cult of Hero Worship?”
 summary: Getting through my list of things to read, this article from AIGA written by Aggie Toppins had me nodding along throughout.

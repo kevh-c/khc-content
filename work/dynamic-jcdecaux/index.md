@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Dynamic, JCDecaux
 summary: A platform providing easy-to-use tools to deliver contextual advertising.
 tags:

@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Open University iBooks
 summary: Translating a popular alumni magazine in to a digital, downloadable format.
 tags:

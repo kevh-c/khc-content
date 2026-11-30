@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Reflecting on 2022
 summary: Like a lot of folks I'm kicking off 2023 looking back at the year past and planning for the next.
 date: 2023-01-01

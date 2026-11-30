@@ -1,4 +1,5 @@
 ---
+draft: false
 title: UK Census – Me and My Community
 summary: Educational Flash game designed to teach the importance of a census.
 tags:

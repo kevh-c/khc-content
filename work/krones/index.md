@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Krones
 summary: Global redesign for the worlds largest bottling machine manufacturer.
 tags:

@@ -1,4 +1,5 @@
 ---
+draft: false
 title: The art of retention
 summary: I've been trawling through the archives of Paul Rand and it reminded me of an important lesson I'd forgotten about.
 date: 2023-01-02

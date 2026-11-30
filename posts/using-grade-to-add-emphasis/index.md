@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Using grade to add emphasis
 summary: Adding a stronger weight to your type when interacting with it is now way easier with variable fonts.
 date: 2023-01-09

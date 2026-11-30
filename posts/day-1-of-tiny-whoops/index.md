@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Day 1 of tiny whoops
 summary: Delving in to the very addictive world of tiny whoop drones and the steep learning curve ahead of me.
 date: 2023-01-08

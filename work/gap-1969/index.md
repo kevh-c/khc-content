@@ -1,4 +1,5 @@
 ---
+draft: false
 title: "Gap #1969"
 summary: Facebook app and micro-site for a new clothing campaign.
 tags:

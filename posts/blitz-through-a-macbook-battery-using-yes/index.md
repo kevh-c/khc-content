@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Blitz through a MacBook battery using 'yes'
 summary: I found myself needing to test the charge on a MacBook Air battery and discovered a neat little Unix command called `yes`.
 date: 2025-10-01T15:19:53Z

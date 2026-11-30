@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Electrolux SE
 summary: A prototype aiming to help someone pick their perfect washing machine.
 tags:

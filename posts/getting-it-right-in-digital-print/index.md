@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Getting it right in (digital) print
 summary: I had to convert a successful quarterly student magazine in to a digital format. Here's what I learnt.
 date: 2013-06-12

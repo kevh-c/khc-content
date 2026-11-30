@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Another chapter begins — I'm joining Twilio
 summary: After nearly 6 years of freelancing I've decided to join Twilio on a permanent basis — and it's a daunting thing!
 date: 2019-02-05

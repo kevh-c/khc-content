@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Lumiere 2013
 summary: Responsive site for a city-wide light festival around Durham and Derry.
 tags:

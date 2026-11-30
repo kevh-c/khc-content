@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Peace Camp 2012
 summary: Site and social platform for a UK wide art installation.
 tags:

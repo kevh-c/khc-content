@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Frigidaire UK
 summary: A microsite celebrating the brand from the inventors of the first electric fridge.
 tags:

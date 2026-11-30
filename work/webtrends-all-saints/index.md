@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Webtrends - All Saints Visualisation
 summary: A real-time data driven visualisation for HD displays.
 tags:

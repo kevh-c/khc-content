@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Yondapp
 summary: A navigation tool to help you find friends and places where a map may not useful.
 tags:

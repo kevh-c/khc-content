@@ -1,4 +1,5 @@
 ---
+draft: false
 title: Coca-Cola Enterprises
 summary: An agile approach to designing a visual refresh for this responsive site.
 tags:
