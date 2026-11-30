@@ -58,10 +58,12 @@ A popular feature from customer feedback was the ability to use the app to scan 
 
 I created the following high fidelity prototype using Flinto which we also used to test with customers. User feedback showed that _removing_ this data was as important as adding it, which we made simple with a "hold to remove" feature.
 
-<video controls>
-  <source src="/media/video/british-airways-passport-prototype.mp4" type="video/mp4">
-  <source src="/media/video/british-airways-passport-prototype.webm" type="video/webm">
-</video>
+<figure>
+  <video controls>
+    <source src="/media/video/british-airways-passport-prototype.mp4" type="video/mp4">
+    <source src="/media/video/british-airways-passport-prototype.webm" type="video/webm">
+  </video>
+</figure>
 
 ## Booking flow exploration
 
@@ -79,7 +81,9 @@ Using a chatbot as a starting point, this booking flow exploration aimed to give
 
 Already launched in the first release, I helped with phase 2 of the timeline which involved a refined look and feel and the ability to explore multiple legs of a journey in one view. One concept I was very happy with explored persistent information and how that would contract as the user scrolls through their timeline.
 
-<video controls>
-  <source src="/media/video/british-airways-timeline-prototype.mp4" type="video/mp4">
-  <source src="/media/video/british-airways-timeline-prototype.webm" type="video/webm">
-</video>
+<figure>
+  <video controls>
+    <source src="/media/video/british-airways-timeline-prototype.mp4" type="video/mp4">
+    <source src="/media/video/british-airways-timeline-prototype.webm" type="video/webm">
+  </video>
+</figure>

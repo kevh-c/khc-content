@@ -38,7 +38,9 @@ Working with two other senior designers, I supported them in the overall look an
 
 On the homepage we produced a handful of video and HTML5 promos which I led and art directed. I worked closely with the development team to make sure that they could be maintained in the CMS, while also making sure that each promo retained a sense of individuality. This involved creating a range of templates with varying layouts which could all accommodate either image, video, or HTML5 animations.
 
-<video controls>
-  <source src="/media/video/krones-homescreen-promos.mp4" type="video/mp4">
-  <source src="/media/video/krones-homescreen-promos.webm" type="video/webm">
-</video>
+<figure>
+  <video controls>
+    <source src="/media/video/krones-homescreen-promos.mp4" type="video/mp4">
+    <source src="/media/video/krones-homescreen-promos.webm" type="video/webm">
+  </video>
+</figure>
