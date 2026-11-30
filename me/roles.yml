@@ -1,0 +1,42 @@
+# Roles appear on the home page timeline. Roles with a summary also appear in the CV's Experience section.
+roles:
+  - start: 2026-10-13
+    role: Lead Product Designer
+    at: ZOE
+    url: https://zoe.com/
+    summary: Design lead focussed on design systems for app and web while leading feature development for the ZOE app focussed on improving aspects around tracking.
+  - start: 2021-08-01
+    end: 2026-09-15
+    role: Staff Product Designer
+    at: Checkout.com
+    url: https://checkout.com/
+    summary: Design lead across enterprise experiences and design systems — shipping complex payment experiences, influencing at executive level, and growing design capability.
+    highlights:
+      - Owned the Checkout Design System from proof-of-concept to org-wide adoption over four years — shipping 50+ components and patterns, establishing governance and contribution models, and reporting usage metrics to C-Suite stakeholders. Led a brand refresh through the system with a lean two-designer, two-engineer team, with minimal disruption thanks to prior investment in component architecture.
+      - Researched, defined and implemented agentic workflows for the design system — accelerating component creation and documentation, and enabling designers to take work from concept to production independently.
+      - Led C-Suite buy-in and strategy to implement WCAG 2.2 (AA) accessibility improvements that directly contributed to two merchant wins with $1m+ throughput — where accessibility had previously been cited as a blocker — and strengthened the company's position in RFP processes.
+      - Defined a comprehensive Analytics strategy for Enterprise experiences, designing and shipping multiple projects that unified payment lifecycle storytelling across Dashboard. In 2026, Checkout.com's Forrester score for data, analytics and insight rose from 3/5 to 5/5 — placing the company alongside Stripe and Adyen.
+      - Grew design capability across a 31-person design org — directly mentoring four product designers pursuing leadership paths, enabling designers to prototype in real frontend code using AI tooling, and partnering with engineering to create onboarding guidance for designers contributing to production codebases.
+  - start: 2019-02-01
+    end: 2021-07-01
+    role: Senior Product Designer
+    at: Twilio
+    url: https://twilio.com/
+    summary: Delivered across enterprise and consumer mobile at Twilio — bringing mobile expertise to an established contact centre platform and leading a greenfield product from concept to private beta.
+    highlights:
+      - As sole lead designer, took [Twilio Frontline](https://www.twilio.com/en-us/changelog/twilio-frontline-web-interface-now-in-beta) from concept to private beta — a consumer iOS and Android app for frontline workers managing multiple messaging channels. Ran a field trial with Nordstrom employees; a testing connector devised under Covid restrictions proved useful enough to ship with the beta release.
+      - Contributing designer of [Flex](https://www.twilio.com/en-us/flex)'s programmable component system — a fully customisable UI framework enabling enterprise customers to inject individual components into third-party platforms such as Salesforce. Aligned with PMM to ensure a consistent story from technical documentation through to marketing and sale. Presented Flex at Twilio's annual SIGNAL conference at the Moscone Center.
+      - Shipped a responsive framework that brought the existing contact centre experience to mobile for agents and supervisors in the field.
+  - start: 2014-09-01
+    end: 2019-02-01
+    role: Freelance design and front-end development
+    cv_heading: Freelance
+    summary: "Five years of freelance and contract work across product design and front-end engineering — from early-stage startups to household-name brands, with an extended period living and working in Stockholm. Clients included: British Airways, New Look, Moorfields Eye Hospital, Electrolux, Sainsbury's, and JCDecaux."
+  - start: 2012-05-01
+    end: 2014-08-01
+    role: Senior Digital Designer
+    at: August Media / Publicis
+  - start: 2008-09-01
+    end: 2012-05-01
+    role: Digital Designer
+    at: ID Media Group

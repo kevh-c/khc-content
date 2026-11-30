@@ -1,0 +1,48 @@
+groups:
+  - label: visual & interaction design
+    skills:
+      - prototyping
+      - motion & micro-interactions
+      - typography
+      - responsive design
+      - native mobile design (iOS/Android HIG)
+      - UI tooling (Figma, Penpot, Sketch)
+  - label: design systems
+    skills:
+      - component libraries
+      - design tokens
+      - governance & contribution models
+      - measuring design system ROI
+      - documentation
+      - multi-brand theming
+  - label: design leadership
+    skills:
+      - mentorship
+      - design critique
+      - hiring & interviewing
+      - competency frameworks
+      - c-suite stakeholder management
+  - label: product & strategy
+    skills:
+      - product strategy
+      - roadmap prioritisation
+      - OKRs
+      - analytics strategy
+      - competitive analysis
+      - business case development
+  - label: user research & accessibility
+    skills:
+      - usability testing
+      - journey mapping
+      - jobs-to-be-done
+      - WCAG 2.2
+      - inclusive design
+      - screen reader testing
+  - label: frontend development
+    skills:
+      - HTML
+      - CSS
+      - JavaScript
+      - TypeScript (intermediate)
+      - React (intermediate)
+      - WCAG 2.2 accessibility

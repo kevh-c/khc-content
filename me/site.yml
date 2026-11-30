@@ -1,0 +1,19 @@
+name: Kevin Healy-Clarke
+description: My small corner of the internet. An interaction designer obsessing over the web and digital products. Trying to leave things better than I found them.
+author:
+  name: Kevin Healy-Clarke
+  email: hello@kevhealy.com
+socials:
+  website: kevinhealyclarke.co.uk
+  email: hello@kevhealy.com
+  bluesky: bsky.app/profile/kevinhealyclarke.co.uk
+  mastodon: mastodon.design/@kh_c
+  linkedin: linkedin.com/in/kevh-c
+  github: github.com/kevh-c
+identityLinks:
+  - https://github.com/kevh-c
+  - https://mastodon.design/@kh_c
+openGraph:
+  locale: en_GB
+  image: /og-default.jpg
+  imageAlt: KH-C cover
