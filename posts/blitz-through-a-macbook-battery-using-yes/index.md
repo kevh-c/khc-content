@@ -13,7 +13,7 @@ Before diving in it's worth mentioning that my command line experience is very m
 
 A little bit about `yes`: when run, `yes` prints out a specified string and a new line as a continuous stream until stopped. If no string is given then it prints out 'y' by default:
 
-```sh-session
+```shellsession
 yes “All work and no play…”
 All work and no play…
 All work and no play…
@@ -30,7 +30,7 @@ So what does this have to do with testing the charge on a MacBook Air battery? W
 
 Here is the command to run: 
 
-```sh-session
+```shellsession
 yes > /dev/null &
 ```  
 
