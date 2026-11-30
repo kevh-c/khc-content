@@ -24,4 +24,4 @@ This weekend I've spent some time exploring the [archives of Paul Rand](https://
 
 It's a simple enough statement but it encapsulates what we were trying to be taught in that design exercise all those years ago.
 
-Thinking about [the year ahead](/blog/2023/01/reflecting-on-2022/) I've been telling myself to focus on iteration — this has reminded me that what we retain in our designs and experiences is just as important.
+Thinking about [the year ahead](/blog/reflecting-on-2022/) I've been telling myself to focus on iteration — this has reminded me that what we retain in our designs and experiences is just as important.
