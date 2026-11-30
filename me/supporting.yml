@@ -1,0 +1,15 @@
+projects:
+  - name: Piccalilli
+    url: https://piccalil.li/
+    description: I'll happily support anything Andy Bell and Set Studio make. Piccalilli is my go-to for learning about the open web, and is an essential resource for the tech community.
+    logo: ./supporting-piccalilli.png
+    since: 2025-05-21
+    platform: Open Collective
+    platform_url: https://opencollective.com/piccalilli
+  - name: Cra Browser
+    url: https://crabrowser.app
+    description: A fantastic open source replacement for Arc, now that The Browser Company has dropped support for it. It's now become my default browser.
+    logo: ./supporting-cra-browser.png
+    since: 2026-11-18
+    platform: GitHub Sponsors
+    platform_url: https://github.com/sponsors/VictorKildahl

@@ -9,7 +9,7 @@ posts/<slug>/index.md              blog posts
 notes/<yyyy-mm-dd>-<hhmm>/index.md  notes
 work/<slug>/index.md               case studies
 pages/<page>/index.md              home, work, cv and colophon
-about/*.yml                        site details, now updates, roles and skills
+me/*.yml                           site details, now updates, roles, skills and open source I support
 media/                             anything not tied to one entry, videos in media/video
 ```
 
